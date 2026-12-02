@@ -1,0 +1,6 @@
+{
+  "name": "Room No. 309 – The Last Recording",
+  "description": "A continuous 6-minute cinematic 2D animated dark anime horror and psychological thriller film with Hindi voiceover, synchronized subtitles, and immersive horror sound design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

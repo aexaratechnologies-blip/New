@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-hindi: 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #050505;
+    color: #f4f4f5;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-hindi {
+  font-family: var(--font-hindi);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.subtitle-outline {
+  text-shadow:
+    -1.5px -1.5px 0 rgba(0, 0, 0, 0.96),
+    1.5px -1.5px 0 rgba(0, 0, 0, 0.96),
+    -1.5px 1.5px 0 rgba(0, 0, 0, 0.96),
+    1.5px 1.5px 0 rgba(0, 0, 0, 0.96),
+    0 3px 14px rgba(0, 0, 0, 0.95);
+}
+
+/* Custom sleek crimson film scrubber */
+input[type='range'].cinema-scrubber {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range'].cinema-scrubber::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 999px;
+}
+
+input[type='range'].cinema-scrubber::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #f4f4f5;
+  border: 2px solid #e11d48;
+  margin-top: -5px;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type='range'].cinema-scrubber:hover::-webkit-slider-thumb,
+input[type='range'].cinema-scrubber:focus-visible::-webkit-slider-thumb {
+  transform: scale(1.25);
+}
+
+input[type='range'].cinema-scrubber::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #f4f4f5;
+  border: 2px solid #e11d48;
+}
